@@ -1,4 +1,3 @@
-
 # Planos-del-Aprendizaje-Armando-el-Circuito-Comunicativo
 Planos del Aprendizaje: Armando el Circuito Comunicativo - Patrulla Águilas Digitales
 Plano comunicativo – PATRULLA ÁGUILAS DIGITALES
@@ -41,7 +40,8 @@ Utilizamos diferentes medios de enseñanza y comunicación que facilitan nuestro
 •	Medios digitales: Genially, Canva, WhatsApp, Google Meet, Zoom, Google Docs y plataformas educativas.
 Estos recursos nos permiten acceder a la información, mantenernos comunicados, compartir conocimientos y desarrollar actividades de manera colaborativa.
 ¿Qué obstáculos interfieren en la comunicación?
-Entre los principales obstáculos que pueden afectar nuestra comunicación se encuentran las fallas en la conexión a internet, los problemas de audio y video, las distracciones del entorno, la falta de participación, las instrucciones poco claras y el desconocimiento de algunas herramientas digitales. Estos factores representan el ruido dentro del circuito comunicativo, ya que pueden dificultar la recepción y comprensión del mensaje.________________________________________
+Entre los principales obstáculos que pueden afectar nuestra comunicación se encuentran las fallas en la conexión a internet, los problemas de audio y video, las distracciones del entorno, la falta de participación, las instrucciones poco claras y el desconocimiento de algunas herramientas digitales. Estos factores representan el ruido dentro del circuito comunicativo, ya que pueden dificultar la recepción y comprensión del mensaje.
+________________________________________
 🔧 Diseño del circuito comunicativo
 Elemento	Quién / Qué	Detalles / Ejemplos	Representación visual
 Emisor	Docente e integrantes de la patrulla.	Transmiten instrucciones, conocimientos, ideas y orientaciones para desarrollar la actividad.	Docente o persona hablando.
@@ -52,8 +52,6 @@ Ruido		Interferencias técnicas, ambientales y personales.
 Retroalimentación
 		Respuestas del docente y los estudiantes.
 	Preguntas, comentarios, correcciones, sugerencias y aclaraciones sobre la actividad.	Flechas de intercambio y diálogo.
-
-
 ________________________________________
 🔄 Esquema del circuito comunicativo
 [Docente] ➡️ [Plataforma virtual] ➡️ [Estudiantes]
@@ -65,6 +63,7 @@ ________________________________________
 Como Patrulla Águilas Digitales, comprendimos que la comunicación es fundamental para lograr un aprendizaje efectivo en los entornos virtuales. A través de esta actividad pudimos identificar las diferencias entre los modelos lineal, interactivo y constructivista, así como la importancia que tiene cada uno dentro del proceso educativo.
 También reconocimos que los medios de enseñanza facilitan la comprensión de los contenidos y permiten mantener una conexión entre el docente y los estudiantes. Consideramos que la participación activa, la retroalimentación y el trabajo colaborativo son esenciales para superar las dificultades de comunicación y construir conocimientos de manera conjunta.
 Como futuros docentes, debemos aprender a seleccionar y utilizar adecuadamente los recursos tecnológicos, tomando en cuenta las necesidades de nuestros estudiantes para crear experiencias de aprendizaje más dinámicas, inclusivas y significativas.
+
 <img width="544" height="363" alt="Circuito comunicativo" src="https://github.com/user-attachments/assets/266cf14d-f7de-4d3a-92c9-4f8e02b4d8cf" />
 
 
