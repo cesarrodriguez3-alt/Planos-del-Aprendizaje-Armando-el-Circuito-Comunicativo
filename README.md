@@ -1,4 +1,4 @@
-<img width="544" height="363" alt="Circuito comunicativo" src="https://github.com/user-attachments/assets/266cf14d-f7de-4d3a-92c9-4f8e02b4d8cf" />
+
 # Planos-del-Aprendizaje-Armando-el-Circuito-Comunicativo
 Planos del Aprendizaje: Armando el Circuito Comunicativo - Patrulla Águilas Digitales
 Plano comunicativo – PATRULLA ÁGUILAS DIGITALES
@@ -65,6 +65,6 @@ ________________________________________
 Como Patrulla Águilas Digitales, comprendimos que la comunicación es fundamental para lograr un aprendizaje efectivo en los entornos virtuales. A través de esta actividad pudimos identificar las diferencias entre los modelos lineal, interactivo y constructivista, así como la importancia que tiene cada uno dentro del proceso educativo.
 También reconocimos que los medios de enseñanza facilitan la comprensión de los contenidos y permiten mantener una conexión entre el docente y los estudiantes. Consideramos que la participación activa, la retroalimentación y el trabajo colaborativo son esenciales para superar las dificultades de comunicación y construir conocimientos de manera conjunta.
 Como futuros docentes, debemos aprender a seleccionar y utilizar adecuadamente los recursos tecnológicos, tomando en cuenta las necesidades de nuestros estudiantes para crear experiencias de aprendizaje más dinámicas, inclusivas y significativas.
-
+<img width="544" height="363" alt="Circuito comunicativo" src="https://github.com/user-attachments/assets/266cf14d-f7de-4d3a-92c9-4f8e02b4d8cf" />
 
 
