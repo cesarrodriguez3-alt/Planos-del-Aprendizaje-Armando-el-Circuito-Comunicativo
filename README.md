@@ -1,6 +1,4 @@
 <img width="544" height="363" alt="Circuito comunicativo" src="https://github.com/user-attachments/assets/266cf14d-f7de-4d3a-92c9-4f8e02b4d8cf" />
-<img width="846" height="564" alt="image" src="https://github.com/user-attachments/assets/0d8105bc-ed4c-4d05-8c36-439a2f8023d0" />
-<img width="846" height="564" alt="image" src="https://github.com/user-attachments/assets/277220ec-7fc8-47c1-a860-49253fca5d6e" />
 # Planos-del-Aprendizaje-Armando-el-Circuito-Comunicativo
 Planos del Aprendizaje: Armando el Circuito Comunicativo - Patrulla Águilas Digitales
 Plano comunicativo – PATRULLA ÁGUILAS DIGITALES
